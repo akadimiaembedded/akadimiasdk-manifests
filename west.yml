@@ -1,0 +1,15 @@
+manifest:      
+  self:
+    path: .
+  
+  remotes:
+    - name: akadimia-embedded
+      url-base: https://github.com/akadimiaembedded
+
+  projects:
+    - name: akadimia-zephyr
+      remote: akadimia-embedded
+      revision: v4.4.0
+      path: zephyr
+      import: 
+        true
